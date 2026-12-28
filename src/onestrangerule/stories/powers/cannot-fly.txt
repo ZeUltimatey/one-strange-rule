@@ -1,0 +1,26 @@
+title: In this town, everybody can fly except me
+topic: powers
+hero: girl
+sign: NO WALKING
+wears: nothing
+does: float
+cast: my teacher = teacher, the mayor = mayor
+description: Everybody in this town can fly. She knows everything about the ground.
+
+In this town, everybody can fly. | street day | everybody float happy | | | follow the rule | | wide
+They fly to work, and they fly to the shop to get milk. | square morning | a townsperson float happy | | bag | follow the rule | | full
+Nobody has touched a ladder in a hundred years. | street day | a townsperson float sly | | ladder | follow the rule | | full
+I cannot fly. I am the only one who walks. | street day | me walk calm | | | follow the rule | | full
+At school, my teacher writes down that I am missing, because she never looks down. | classroom day | my teacher float calm | me wave sad | book | nobody | | full
+But I know every stone in this town. And every dog. | park day | me wave happy | | dog | follow the rule | | full
+The other kids call me the carpet. | street day | me stand sad | a townsperson laugh happy | | follow the rule | | medium
+Then came the big storm. | square day | everybody panic scared | | | panic | rain | wide
+The wind took the mayor first. After that, it took my whole class. | square night | the mayor float scared | | | follow the rule | rain | full
+They were up there in the dark, and they were screaming. | street night | everybody float scared | | | follow the rule | rain | wide
+I was standing on the ground, and I was completely fine. | street night | me stand calm | | | nobody | rain | close
+So I climbed on a box, and I took the first hand I could reach. | street night | me cheer scared | a townsperson float scared | box | follow the rule | rain | full
+He held on to the next one. And she held on to the next one. | street night | a townsperson float scared | a townsperson float scared | | follow the rule | rain | full
+All night long, I held the whole town with one hand. | street night | me cheer angry | | | follow the rule | rain | wide
+In the morning, they came down, one by one. They did not know how to stand. | street morning | everybody sit shocked | | | nobody | | wide
+My teacher looked at me for a very long time. | street morning | my teacher stare calm | me stand calm | | stare | | medium
+Then she opened her book, and she wrote, present. | street morning | my teacher hold happy | me stand happy | book | stare | | medium

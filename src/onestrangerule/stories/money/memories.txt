@@ -1,0 +1,18 @@
+title: In this town, you pay with your memories
+topic: money
+hero: boy
+sign: WE ONLY TAKE MEMORIES
+wears: nothing
+does: walk
+cast: the mayor = mayor
+description: A loaf of bread costs one birthday. The rich own everything, and remember nothing.
+
+In this town, you pay with your memories. | square day | everybody walk calm | | | follow the rule | | wide
+A loaf of bread costs one birthday. A car costs a whole summer. | shop day | a townsperson hold sad | | bread | nobody | | medium
+The rich own everything, and they remember nothing. | town hall day | the mayor look_around calm | | piano | nobody | | full
+I am poor, so I still remember it all. | park sunset | me dance happy | | | walk by | | full
+One day, the mayor offered me his house for just one memory. | street day | the mayor point happy | me stand shocked | | walk by | | full
+He wanted the one of my mother singing. | street day | the mayor whisper sly | me look_around sad | | nobody | | close
+I said no, and he asked me what a mother was. | street sunset | the mayor think sad | me freeze shocked | | nobody | | medium
+So I sat down and told him. It took all night. | park night | me talk happy | the mayor sit sad | | nobody | | full
+He paid me nothing. But he cried the whole way home. | street morning | the mayor walk sad | | | nobody | | wide

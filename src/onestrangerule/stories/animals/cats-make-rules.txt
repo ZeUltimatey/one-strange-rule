@@ -1,0 +1,26 @@
+title: In this town, the cats make the rules
+topic: animals
+hero: boy
+sign: ASK A CAT FIRST
+wears: fish
+does: walk
+cast: the mayor = mayor, my neighbor = old woman
+description: If a cat sits on it, it belongs to the cat. No cat ever sat on anything of his.
+
+In this town, the cats make all the rules. | square day | everybody bow calm | | cat | bow | | wide
+If a cat sits on your chair, it is not your chair anymore. | home day | a townsperson stand sad | | cat | nobody | | full
+If a cat sits on your car, you walk to work. | street morning | a townsperson walk calm | | car | walk by | | wide
+One of them fell asleep on the throne, so now he is the mayor. | town hall day | the mayor bow sad | | cat | bow | | full
+That was two years ago. It is going very well. | square day | everybody cheer happy | | | cheer | confetti | wide
+But no cat has ever sat on anything of mine. | bedroom day | me sit sad | | | nobody | | full
+Not on my bed. Not on my bag. I even bought a box. | home day | me point sad | | box | nobody | | full
+My neighbor feels so sorry for me that she sends me letters. | street day | my neighbor hold sad | me stand sad | letter | walk by | | medium
+Then last night, I heard something outside. | bedroom night | me look_around shocked | | | nobody | | medium
+It was a tiny cat, all alone in the rain. | street night | me freeze sad | | cat | nobody | rain | full
+I sat down next to her, so the rain would hit me instead. | street night | me sit calm | | cat | nobody | rain | full
+She looked at my shoes. She looked at my whole life. | street night | me sit scared | | cat | nobody | rain | close
+Then she fell asleep on my foot. | street night | me sit shocked | | cat | nobody | rain | full
+I did not move. I know the rules. | street night | me sit proud | | cat | nobody | rain | medium
+In the morning, the whole town came, and they bowed. | street morning | me sit happy | | cat | bow | | wide
+That was six days ago. | street sunset | me sit calm | | cat | walk by | | full
+I cannot feel my legs. I have never been so proud. | street sunset | me sit happy | | cat | cheer | | close

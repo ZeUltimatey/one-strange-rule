@@ -1,0 +1,18 @@
+title: In this town, the dogs walk the people
+topic: animals
+hero: boy
+sign: KEEP YOUR HUMAN CLOSE
+wears: nothing
+does: walk
+cast:
+description: The dogs take the people for a walk, twice a day. He never had a dog.
+
+In this town, the dogs take the people for a walk. | street day | everybody walk happy | | dog | follow the rule | | wide
+Twice a day, and three times on Sunday. | park day | a townsperson walk happy | | dog | walk by | | full
+If you behave, you get to sit on the couch. | home day | a townsperson sit happy | | dog | nobody | | full
+I never had a dog, so I walked myself. | street day | me walk sad | | | walk by | | full
+People stared at me from behind their fences. | street day | me freeze scared | | | stare | | wide
+Then one evening, an old dog sat down in front of my door. | street sunset | me look_around shocked | | dog | nobody | | full
+He had a leash in his mouth, and it was not for him. | street sunset | me point shocked | | dog | nobody | | medium
+I said I was fine on my own. | street sunset | me talk sad | | dog | nobody | | medium
+He waited anyway. We leave at eight tomorrow. | street morning | me walk happy | | dog | walk by | | full

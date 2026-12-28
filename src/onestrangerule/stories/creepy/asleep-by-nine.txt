@@ -1,0 +1,26 @@
+title: In this town, you must be asleep by nine
+topic: creepy
+hero: boy
+sign: ASLEEP BY NINE
+wears: pillow
+does: walk
+cast: my mother = woman, a voice = stranger*, the boy = twin, the mayor = mayor*
+description: At nine, the lights go out. If you are still awake, there is a second rule.
+
+In this town, everybody has to be asleep by nine. | street sunset | everybody walk calm | | | follow the rule | | wide
+At eight, the bell rings, and people run home. | square sunset | a townsperson run scared | | bell | run away | | full
+Even the mayor falls asleep on his throne. | town hall night | the mayor sit asleep | | | nobody | | full
+If you are still awake, you have to pretend. That is the second rule. | bedroom night | me sleep calm | | | nobody | | medium
+My mother never told me why. She only said, keep your eyes closed. | home sunset | my mother whisper scared | me stand calm | | nobody | | medium
+Last night, I could not sleep. | bedroom night | me sit scared | | | nobody | | full
+At nine, the lights went out in the whole street. | street night | everybody freeze calm | | | nobody | lights go out | wide
+Then somebody knocked. Not at the front door. At the door of my closet. | bedroom night | a voice knock calm | | door | nobody | | full
+I closed my eyes. Somebody pulled the blanket up to my chin. | bedroom night | me sleep scared | | | nobody | | close
+And a voice said, this one is asleep. | bedroom night | a voice whisper calm | | | nobody | | close
+I counted to a thousand. Then I opened one eye. | bedroom night | me sleep scared | | | nobody | | close
+My room was full of people. They were standing very still. | bedroom night | everybody stare calm | | | stare | | wide
+And one of them was a boy who looked exactly like me. | bedroom night | me freeze shocked | the boy stare calm | | stare | | full
+He put a finger on his lips. He was shaking. | bedroom night | the boy whisper scared | me freeze scared | | nobody | | medium
+He whispered, in our town, nobody is allowed to see you. | bedroom night | the boy whisper scared | me stand shocked | | nobody | | close
+Then the sun came up, and he lay down in my bed. | bedroom morning | the boy sleep calm | | | nobody | | full
+Now I am the one standing here, very still. And he is not asleep either. | bedroom morning | me stare calm | | | stare | | close

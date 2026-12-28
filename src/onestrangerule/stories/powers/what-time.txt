@@ -1,0 +1,18 @@
+title: In this town, my power was useless
+topic: powers
+hero: boy
+sign: WHAT IS YOUR POWER?
+wears: nothing
+does: jump
+cast: my brother = boy, the baker = shopkeeper
+description: Everybody gets a power when they turn ten. His is telling the time.
+
+In this town, everybody gets a power when they turn ten. | street day | everybody jump happy | | | follow the rule | | wide
+My brother can fly. The baker is never tired. | park day | my brother float happy | me wave calm | | walk by | | full
+I can always tell what time it is. | street day | me point happy | | | walk by | | medium
+They laughed so loud that my cake fell over. | home day | me hold sad | a townsperson laugh happy | cake | laugh | | medium
+Then one morning, every clock in town stopped. | square morning | everybody freeze shocked | | | stare | | wide
+The school never opened, and nobody knew when to sleep. | street sunset | a townsperson panic scared | | | panic | | full
+They came to my door with lanterns and blankets. | street night | me freeze shocked | the baker knock sad | lantern | stare | | full
+What time is it, they asked. | street night | the baker talk scared | me look_around calm | | stare | | medium
+I looked at all of them and said, time to say sorry. | street night | me point sly | | | bow | | full

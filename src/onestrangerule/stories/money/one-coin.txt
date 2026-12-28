@@ -1,0 +1,26 @@
+title: In this town, you get one coin for life
+topic: money
+hero: girl
+sign: ONE COIN. ONE LIFE.
+wears: nothing
+does: hold
+cast: the baker = shopkeeper, the mayor = mayor, my grandmother = old woman, an old man = old man, the ice cream man = man
+description: Everybody gets exactly one coin, so nobody ever spends it. She lasted one day.
+
+In this town, everybody gets exactly one coin. For their whole life. | square day | everybody look_around calm | | coin | walk by | | wide
+So of course, nobody ever spends it. | street day | a townsperson hold scared | | coin | walk by | | medium
+The baker has not sold a bread in twenty years. He has a lot of bread. | shop day | the baker hold sad | | bread | nobody | | full
+The mayor keeps his coin in a safe, and he sleeps next to it. | town hall night | the mayor sleep calm | | safe | nobody | | full
+My grandmother kept hers for eighty years. Nothing was ever good enough. | home sunset | my grandmother hold sad | me sit calm | coin | nobody | | medium
+I kept mine for one day. | street morning | me hold happy | | coin | walk by | | medium
+Because in the park, I met an old man who had never tasted ice cream. | park day | an old man sit sad | me stand sad | | walk by | | full
+So I bought him one. And everybody screamed. | park day | me hold happy | an old man cheer happy | ice cream | panic | | full
+They said, now you have nothing. And that was true. | street day | me stand sad | | | point | | medium
+But now the ice cream man had two coins. He had no idea what to do. | park day | the ice cream man panic shocked | | coin | stare | | full
+So he bought a balloon. | street day | the ice cream man hold happy | a townsperson cheer happy | balloon | stare | | full
+The balloon lady bought a bread. The baker cried, and bought a bicycle. | street day | the baker cheer happy | | bicycle | cheer | | full
+By the evening, there was music on the square. | square sunset | everybody dance happy | | | follow the rule | confetti | wide
+That night, somebody knocked at my door. It was the mayor. | street night | the mayor knock sad | | door | nobody | | full
+He gave me my coin. He said, it came to me, and I do not know what is good. | home night | the mayor hold sad | me stand calm | coin | nobody | | medium
+He looked very small without his safe. | home night | the mayor sit sad | me look_around calm | | nobody | | full
+So I took my coat, and I told him about the ice cream. | street night | me walk happy | the mayor walk happy | ice cream | nobody | | full

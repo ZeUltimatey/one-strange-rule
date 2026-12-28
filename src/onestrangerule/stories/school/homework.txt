@@ -1,0 +1,18 @@
+title: In this town, teachers get the homework
+topic: school
+hero: boy
+sign: TEACHERS! HOMEWORK IS DUE
+wears: backpack
+does: walk
+cast: my math teacher = teacher
+description: The children give the homework here. He is the only one who never gave any.
+
+In this town, the children give the teachers homework. | classroom day | everybody cheer happy | | | follow the rule | | wide
+If a teacher forgets it, she has to stand in the corner. | classroom day | my math teacher cry sad | me point calm | | nobody | | medium
+My math teacher has been in that corner since Monday. | classroom sunset | my math teacher sit sad | | | nobody | | full
+I was the only one who never gave any homework. | classroom day | me look_around calm | | | follow the rule | | medium
+The other kids called me the boring one. | street day | me stand sad | a townsperson laugh happy | | laugh | | medium
+Then one evening, all the teachers stood in front of my house. | street sunset | me freeze shocked | | | stare | | wide
+They brought cake, and flowers, and a crown. | street sunset | my math teacher hold happy | me jump shocked | cake | cheer | | full
+They made me the principal. | town hall day | me cheer happy | | | cheer | confetti | full
+Now I have to grade four hundred essays by tomorrow. | classroom night | me panic scared | | box | nobody | | full

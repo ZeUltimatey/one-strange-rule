@@ -1,0 +1,26 @@
+title: In this town, you only let go once
+topic: feelings
+hero: boy
+sign: HOLD ON TO YOUR BALLOON
+wears: balloon
+does: walk
+cast: my friend = boy, his father = man, the baker = shopkeeper
+description: Everybody gets a balloon on the day they are born. He never told anyone why he kept his.
+
+In this town, everybody gets a balloon on the day they are born. | street day | everybody walk happy | | | follow the rule | | wide
+You take it everywhere. To school, to the shop, and to bed. | shop day | a townsperson walk happy | a townsperson wave happy | | walk by | | full
+When you are very, very sad, you are allowed to let it go. But only once. | park sunset | a townsperson look_around sad | | | nobody | | medium
+Then somebody who loves you has to go and find it. | forest day | a townsperson run scared | | | nobody | | full
+My friend let go of his when his dog ran away. | park day | my friend cry sad | | | walk by | | medium
+His father walked for two days. He came back with the balloon, and with the dog. | street sunset | his father walk happy | | dog | cheer | | full
+I never let go of mine. | street day | me stand calm | | balloon | walk by | | medium
+I told everybody that I was just never sad. | classroom day | me talk happy | a townsperson talk calm | | follow the rule | | medium
+The truth is, I did not know who would go. | bedroom night | me sit sad | | | nobody | | close
+Last winter, my arm got really tired. | street day | me walk sad | | balloon | walk by | snow | full
+So I went to the park, where nobody could see me, and I opened my hand. | park sunset | me wave sad | | | nobody | snow | wide
+I counted to a hundred. Then I counted to a thousand. | park night | me sit sad | | | nobody | snow | full
+When it got dark, I walked home without it. | street night | me walk sad | | | nobody | snow | wide
+There was a light in front of my house. And then another one. | street night | me freeze shocked | | lantern | nobody | snow | medium
+The whole street was standing there, with snow on their shoes. | street night | everybody stare calm | | | stare | snow | wide
+The baker looked at the ground. He said, we could not find it. | street night | the baker talk sad | me stand sad | | stare | snow | medium
+So they had all brought me theirs. | street night | me cry happy | | | follow the rule | snow | wide

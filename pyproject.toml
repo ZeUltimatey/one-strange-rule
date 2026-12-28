@@ -1,0 +1,38 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "one-strange-rule"
+dynamic = ["version"]
+description = "Makes \"In this town\" videos: short blocky 3D stories about a town with one strange rule."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{ name = "ZeUltimatey" }]
+keywords = ["video", "shorts", "storytelling", "3d", "opengl", "text-to-speech"]
+dependencies = ["moderngl>=5.10", "numpy>=2.0", "pycairo>=1.25"]
+
+[project.optional-dependencies]
+voice = ["kokoro-onnx>=0.4"]
+dev = ["pytest", "ruff"]
+
+[project.scripts]
+one-strange-rule = "onestrangerule.cli:main"
+
+[tool.hatch.version]
+path = "src/onestrangerule/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/onestrangerule"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+ignore = ["E501", "E731", "E741"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

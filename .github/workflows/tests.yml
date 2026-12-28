@@ -1,0 +1,23 @@
+name: tests
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-24.04
+    strategy:
+      matrix:
+        python: ["3.10", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg libcairo2-dev pkg-config libegl1 libgl1 libgl1-mesa-dri fonts-ubuntu
+      - run: pip install ".[dev]"
+      - run: ruff check . && ruff format --check .
+      - run: pytest -rs
+      - run: one-strange-rule check

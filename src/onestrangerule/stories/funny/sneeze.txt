@@ -1,0 +1,18 @@
+title: In this town, sneezing makes you famous
+topic: funny
+hero: boy
+sign: SOMEBODY SNEEZED? CLAP!
+wears: nothing
+does: cheer
+cast: a man = man*
+description: The bigger the sneeze, the longer they clap. He has never sneezed in his life.
+
+In this town, everybody has to clap when somebody sneezes. | square day | everybody cheer happy | | | follow the rule | | wide
+The bigger the sneeze, the longer you clap. | street day | a townsperson bow shocked | | | cheer | | full
+A man with a cold once got his own parade. | street day | a man wave happy | | | cheer | confetti | wide
+Me? I have never sneezed in my life. | home day | me stand calm | | | nobody | | medium
+So nobody has ever clapped for me. | square sunset | me sit sad | | | walk by | | full
+On my birthday, I bought a whole bag of pepper and went to the square. | square day | me walk sly | | bag | walk by | | full
+I sneezed so hard that every hat in town flew off. | square day | me bow shocked | | | run away | ground shakes | full
+Then it was very quiet. | square day | me look_around happy | | | stare | | wide
+Nobody clapped. They needed both hands to look for their hats. | square day | me freeze sad | | | bow | | wide

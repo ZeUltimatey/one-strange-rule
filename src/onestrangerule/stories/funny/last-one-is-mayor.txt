@@ -1,0 +1,26 @@
+title: In this town, never be the last one
+topic: funny
+hero: boy
+sign: LAST ONE HERE IS THE MAYOR
+wears: nothing
+does: run
+cast: the mayor = mayor, a grandmother = old woman
+description: There is a very good reason why everybody in this town is running.
+
+In this town, the last person to arrive has to be the mayor. | square day | everybody run scared | | | follow the rule | | wide
+That is why everybody runs. Everywhere. All day long. | street day | a townsperson run scared | | | run away | | full
+Grandmothers sleep with their shoes on. | bedroom night | a grandmother sleep calm | | | nobody | | full
+Our mayor only stopped once, to tie his shoe. | street day | the mayor bow calm | | | run away | | full
+That was thirty years ago. | town hall day | the mayor sit sad | | | nobody | | full
+He cries every day at noon. You can set your clock by it. | town hall day | the mayor cry sad | me look_around calm | clock | nobody | | medium
+I am slow. I have always been slow. | street day | me walk calm | | | run away | | full
+So I get up at three in the morning, just to be safe. | bedroom night | me jump scared | | | nobody | | full
+Then yesterday, a dog sat down on my foot. | park day | me freeze shocked | | dog | run away | | full
+I could not move him. He looked so happy. | park day | me look_around happy | | dog | nobody | | medium
+When he finally got up, the whole town was waiting for me. | square day | me freeze scared | | | point | | wide
+They gave me a crown, and a very long speech. | town hall day | me hold sad | the mayor talk happy | crown | cheer | | full
+The old mayor hugged me, and then he ran. I have never seen anybody run like that. | street day | the mayor run happy | | | cheer | confetti | full
+So I sat down, and I made my first new rule. | town hall day | me sit sly | | | stare | | medium
+From now on, the first person to arrive has to be the mayor. | square day | me point proud | | | stare | | full
+Since then, nobody in this town has moved. | square day | everybody freeze scared | | | stare | | wide
+The dog moved once. We call him sir now. | square day | me bow calm | | dog | bow | | full

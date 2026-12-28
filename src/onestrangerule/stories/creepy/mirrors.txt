@@ -1,0 +1,18 @@
+title: In this town, cover your mirrors
+topic: creepy
+hero: girl
+sign: TURN YOUR MIRROR TONIGHT
+wears: nothing
+does: sneak
+cast: my neighbor = man, she = twin
+description: Every mirror faces the wall at night. She left hers open.
+
+In this town, every mirror faces the wall at night. | street sunset | everybody sneak scared | | | follow the rule | | wide
+The shops cover their windows. Even the lake gets a blanket. | park sunset | a townsperson sneak scared | | | nobody | | wide
+My neighbor forgot once. In the morning he was left handed. | street morning | my neighbor wave scared | me freeze shocked | | nobody | | medium
+I thought it was just a story, so I left my mirror open. | bedroom night | me hold sly | | mirror | nobody | | medium
+At midnight, my reflection was already awake. | bedroom night | me freeze scared | she stare calm | | nobody | | full
+It waved at me. I had not moved. | bedroom night | she wave happy | me freeze shocked | | nobody | | medium
+I ran to school as soon as the sun came up. | street morning | me run scared | | | walk by | | full
+Everybody said the same thing. You already said good morning. | classroom morning | a townsperson talk calm | me stand shocked | | stare | | medium
+Then I saw my chair. I was sitting in it. | classroom morning | she sit happy | me freeze scared | | stare | | full

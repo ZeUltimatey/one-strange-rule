@@ -1,0 +1,18 @@
+title: In this town, one light above your door
+topic: feelings
+hero: girl
+sign: WHO IS THINKING OF YOU?
+wears: lantern
+does: walk
+cast: my friend = boy
+description: The light only turns on when somebody is thinking of you. Hers has been dark for a long time.
+
+In this town, every person gets one light above their door. | street night | everybody look_around happy | | | follow the rule | | wide
+It only turns on when somebody is thinking of you. | street night | a townsperson cheer happy | a townsperson wave happy | | nobody | | medium
+Some houses are so bright that you need sunglasses. | street day | a townsperson dance happy | | | cheer | | full
+Mine has been dark since my grandfather died. | street night | me sit sad | | | nobody | | full
+I told everybody that the bulb was broken. | classroom day | me talk calm | my friend look_around sad | | nobody | | medium
+One winter night, I carried a box of his things outside. | street night | me walk sad | | box | nobody | snow | full
+His old coat was in there, and a letter with my name. | street night | me hold sad | | letter | nobody | snow | medium
+It said, look up. | street night | me look_around shocked | | | nobody | snow | close
+My light was on. It had only been facing the other way. | street night | me cry happy | | lantern | nobody | snow | wide
