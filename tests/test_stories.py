@@ -59,6 +59,44 @@ def test_mistakes_are_explained(old, new, message):
         parse(GOOD.replace(old, new))
 
 
+@pytest.mark.parametrize("code", [0x00, 0x07, 0x08, 0x0B, 0x1B, 0x7F, 0x85, 0x9B, 0x9D, 0x202E, 0x2066])
+def test_control_characters_are_refused(code):
+    with pytest.raises(StoryError, match=f"story, line 2: .*U\\+{code:04X}") as error:
+        parse(GOOD.replace("topic: funny", f"topic: fun{chr(code)}ny"))
+    assert chr(code) not in str(error.value)
+
+
+@pytest.mark.parametrize(
+    "words",
+    [
+        "Šajā pilsētā, čūska ēd žāvētas ķiršu ogas",
+        "В этом городе все шепчут",
+        "في هذه المدينة، الجميع يهمس",
+        "בעיר הזאת כולם לוחשים\u200f",
+        "इस शहर में क्\u200dष",
+        "この町では、みんなささやく",
+        "👩\u200d👩\u200d👧 ❤️ 👍🏽 🏴\U000e0067\U000e0062\U000e0065\U000e006e\U000e0067\U000e007f",
+        "tab\tis fine",
+    ],
+)
+def test_other_languages_and_emoji_stay_as_they_are(words):
+    story = parse(GOOD.replace("title: In this town, test", f"title: {words}").replace("I wait.", words))
+    assert story["title"] == story["scenes"][2]["narration"] == words
+
+
+def test_windows_line_ends_work():
+    assert parse(GOOD.replace("\n", "\r\n"))["title"] == "In this town, test"
+
+
+def test_a_file_name_cannot_reach_the_terminal(tmp_path, capsys):
+    path = tmp_path / "bad\x1b]0;x\x07.txt"
+    path.write_text("nonsense", encoding="utf-8")
+    assert main(["check", str(path)]) == 1
+    assert main(["make", "no\x1b[2Jstory"]) == 1
+    err = capsys.readouterr().err
+    assert "Error: " in err and "\x1b" not in err and "\x07" not in err
+
+
 def test_command_line(tmp_path, capsys):
     assert main(["check"]) == 0
     assert main(["list"]) == 0
