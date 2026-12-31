@@ -47,6 +47,17 @@ class StoryError(ValueError):
     """Something in a story file is not right. The message says where, and what is allowed."""
 
 
+# Characters that can take over a terminal or make text look different from what it is: control codes
+# (C0 and C1) and the codes that turn the writing direction around. Tabs and line ends are fine, and so
+# are the invisible characters that emoji, Arabic, Hebrew or Hindi need.
+UNSAFE = re.compile("[\x00-\x08\x0b-\x1f\x7f-\x9f\u202a-\u202e\u2066-\u2069]")
+
+
+def plain(text):
+    """The text without anything that could change the terminal it is printed in."""
+    return UNSAFE.sub("?", str(text))
+
+
 def pace(lines):
     """How fast the voice speaks. Long stories with few words are told a little slower."""
     if len(lines) <= SHORT:
@@ -83,7 +94,13 @@ def who(text, names, at):
 
 def parse(text, name="story"):
     """Reads one story and checks every word in it."""
-    head, lines = {}, []
+    head, lines, name = {}, [], plain(name)
+    text = text.replace("\r\n", "\n").replace("\r", "\n")
+    if bad := UNSAFE.search(text):
+        number = text.count("\n", 0, bad.start()) + 1
+        raise StoryError(
+            f"{name}, line {number}: there is an invisible control character (U+{ord(bad[0]):04X}), please remove it"
+        )
     for number, row in enumerate(text.splitlines(), 1):
         row, at = row.strip(), f"{name}, line {number}"
         if not row or row.startswith("#"):

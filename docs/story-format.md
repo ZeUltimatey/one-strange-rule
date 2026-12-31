@@ -1,6 +1,6 @@
 # The story format
 
-A story is a text file: a few settings, an empty line, then one line for every sentence. Lines that start with `#` are ignored. `one-strange-rule check your-file.txt` tells you what is wrong and what you can write instead.
+A story is a text file: a few settings, an empty line, then one line for every sentence. Lines that start with `#` are ignored. Any language and emoji are fine, but invisible control characters are refused. `one-strange-rule check your-file.txt` tells you what is wrong and what you can write instead.
 
 ```text
 title: In this town, nobody whistles

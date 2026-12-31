@@ -6,7 +6,7 @@ import sys
 from pathlib import Path
 
 from . import __version__
-from .stories import SHORT, StoryError, library, load
+from .stories import SHORT, StoryError, library, load, plain
 from .topics import TOPICS
 from .voice import VOICES, download
 
@@ -67,7 +67,7 @@ def main(argv=None):
     try:
         return run(args)
     except (StoryError, RuntimeError, OSError) as error:
-        print(f"Error: {error}", file=sys.stderr)
+        print(f"Error: {plain(error)}", file=sys.stderr)
         return 1
 
 
@@ -89,10 +89,10 @@ def run(args):
         story = choose(args)
         if args.seed is not None:
             story["seed"] = args.seed
-        print(story["title"])
+        print(plain(story["title"]))
         name = story.get("name", "new-story")
         if args.command == "sheet":
-            print(f"Saved {sheet(story, args.out or f'{name}.png', args.voice)}")
+            print(f"Saved {plain(sheet(story, args.out or f'{name}.png', args.voice))}")
         else:
-            print(f"Saved {render(story, args.out or f'{name}.mp4', args.voice, bar)}")
+            print(f"Saved {plain(render(story, args.out or f'{name}.mp4', args.voice, bar))}")
     return 0
